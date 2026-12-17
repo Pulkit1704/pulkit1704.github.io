@@ -1,0 +1,23 @@
+- role: Associate
+  organisation: Reinventa Lifex
+  period: Sep 2026 – Present
+  category: Machine Learning · Single-cell Analysis
+  description: >
+    Developing computational and ML solutions for cell to cell communication networks 
+    supporting peptide based therapeutic development.
+
+- role: Project Associate
+  organisation: CSIR-IGIB
+  period: 2025 – 2026
+  category: Genomics · Bioinformatics
+  description: >
+    Worked on large scale genome analysis workflows processing upto 30,000 genomes 
+    to identify novel protein candidates
+
+- role: MS Researcher
+  organisation: IISER Pune
+  period: Jul 2024 – May 2025
+  category: Cell Biology · Neurodegeneration
+  description: >
+    Developed computational pipelines for protein structure modelling and genome
+    analysis.

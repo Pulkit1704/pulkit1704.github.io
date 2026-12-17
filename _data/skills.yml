@@ -1,0 +1,42 @@
+
+- category: Programming & Data Science
+  description: Programming languages and tools for data manipulation.
+  skills:
+    - Python
+    - Java
+    - Rust
+    - NumPy
+    - Pandas
+    - SQL
+
+- category: Machine Learning
+  description: Statistical learning and predictive modelling.
+  skills:
+    - Scikit-learn
+    - PyTorch
+    - TensorFlow
+    - Keras
+    - Neural Networks
+    - Graph Neural Networks
+
+- category: Bioinformatics
+  description: Computational analysis of biological datasets.
+  skills:
+    - Scanpy
+    - Biopython
+    - BEDTools
+    - deepTools
+    - MODELLER
+    - RNA-seq Analysis
+    - Single-cell Analysis
+
+- category: Software & Development
+  description: Building and deploying computational workflows.
+  skills:
+    - Linux
+    - Git
+    - Docker
+    - Flask
+    - FastAPI
+    - REST APIs
+    - ETL Pipelines

@@ -1,4 +1,158 @@
 ---
-layout: home
-# Index page
+layout: page
 ---
+
+<script>
+  const stylesheet = document.createElement("link");
+  stylesheet.rel = "stylesheet";
+  stylesheet.href = "{{ '/assets/css/custom.css' | relative_url }}";
+  document.head.appendChild(stylesheet);
+</script>
+
+<h1>Hi There!</h1>
+
+<p>I am a biology graduate transitioning into computational biology, bioinformatics, 
+and machine learning, with an interest in developing computational solutions to 
+complex problems in the life sciences.</br>
+
+My academic background is in molecular and cellular biology, complemented by 
+hands-on experience in experimental research, genomics, and computational data 
+analysis. Over time, I have expanded my interests towards machine learning and 
+scientific computing, exploring how statistical learning and deep learning 
+methods can be applied to biological datasets.</br>
+
+I enjoy working at the intersection of biology and computation, particularly when 
+it involves translating biological questions into well-defined computational problems.</p>
+
+<section id="featured-projects" class="home-section">
+
+  <div class="section-heading">
+    <h2>Featured Projects</h2>
+    <a href="{{ '/projects/' | relative_url }}">View all projects →</a>
+  </div>
+
+  <div class="project-grid">
+
+    {% for slug in site.data.featured_projects %}
+
+      {% assign project = site.projects | where: "slug", slug | first %}
+
+      {% if project %}
+
+      <article class="project-card">
+
+        <div class="project-card-header">
+          <span class="project-category">{{ project.category }}</span>
+        </div>
+
+        <h3>
+          <a href="{{ project.url | relative_url }}">
+            {{ project.title }}
+          </a>
+        </h3>
+
+        <p class="project-description">
+          {{ project.description }}
+        </p>
+
+        {% if project.technologies %}
+        <div class="project-tags">
+          {% for technology in project.technologies %}
+            <span class="project-tag">{{ technology }}</span>
+          {% endfor %}
+        </div>
+        {% endif %}
+
+        <a class="project-link" href="{{ project.url | relative_url }}">
+          Explore project →
+        </a>
+
+      </article>
+
+      {% endif %}
+
+    {% endfor %}
+
+  </div>
+
+</section>
+
+
+
+<section id="experience">
+  <h2>Experience</h2>
+
+  <div class="timeline">
+
+    {% for item in site.data.experience %}
+
+    <div class="timeline-item">
+
+      <div class="timeline-content">
+
+        <span class="timeline-date">
+          {{ item.period }}
+        </span>
+
+        <h3>
+          {{ item.role }} — {{ item.organisation }}
+        </h3>
+
+        <p class="timeline-subtitle">
+          {{ item.category }}
+        </p>
+
+        <p>
+          {{ item.description }}
+        </p>
+
+      </div>
+
+    </div>
+
+    {% endfor %}
+
+  </div>
+</section>
+
+
+<section id="skills" class="home-section">
+
+  <h2>Technical Skills</h2>
+
+  <p class="skills-intro">
+    A combination of computational, statistical and
+    biological techniques used in my research and projects.
+  </p>
+
+  <div class="skills-grid">
+
+    {% for group in site.data.skills %}
+
+    <div class="skill-card">
+
+      <h3>{{ group.category }}</h3>
+
+      <p class="skill-description">
+        {{ group.description }}
+      </p>
+
+      <div class="skill-tags">
+
+        {% for skill in group.skills %}
+
+        <span class="skill-tag">
+          {{ skill }}
+        </span>
+
+        {% endfor %}
+
+      </div>
+
+    </div>
+
+    {% endfor %}
+
+  </div>
+
+</section>
